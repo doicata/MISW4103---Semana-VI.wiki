@@ -1,8 +1,8 @@
 ## Wiki Entrega Semana VI
 ### Miembros
-|Nombre                 |
-|-----------------------|
-|Daniel Oicatá Hernández|
-|Daniel Andrade Suárez  |
-|Felix Orduz|
-|Nixon Ortiz|
+|Nombre                 | Correo |
+|-----------------------|--------|
+|Daniel Oicatá Hernández| d.oicata@uniandes.edu.co |
+|Daniel Andrade Suárez  | d.andrades@uniandes.edu.co |
+|Felix Orduz| f.orduz@uniandes.edu.co |
+|Nixon Ortiz| nf.ortiz@uniandes.edu.co |
