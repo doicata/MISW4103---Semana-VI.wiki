@@ -3,6 +3,12 @@
 ----------------------------------------------------------
 #### Escenarios de pruebas
 * [Escenarios de pruebas](Escenarios-de-pruebas)
-------------------------------------------------
+----------------------------------------------------------
 #### Pros y Contras Herramientas
 * [Pros y Contras](Pros-y-Contras)
+----------------------------------------------------------
+#### Estrategias de prueba
+* [Estrategias de prueba](Estrategias-de-prueba)
+----------------------------------------------------------
+#### Enlace video
+* [Enlace video](Enlace-video)
