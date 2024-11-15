@@ -12,3 +12,6 @@
 ----------------------------------------------------------
 #### Enlace video
 * [Enlace video](Enlace-video)
+----------------------------------------------------------
+#### Registro de incidencias
+* [Registro incidencias](Registro-incidencias)
