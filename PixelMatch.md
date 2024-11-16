@@ -9,3 +9,4 @@
 
 | Cons |
 |------|
+| **Imagen resultante:** Aunque la imagen generada por PixelMatch muestra las diferencias entre las imágenes, la superposición de las variaciones puede volverse visualmente abrumadora cuando la comparación incluye muchas diferencias. Esto hace que la interpretación de los resultados sea más compleja y dificulte la visualización clara de los cambios en áreas con muchas diferencias. |
