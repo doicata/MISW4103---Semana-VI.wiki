@@ -1,5 +1,6 @@
 | Pros |
 |------|
+| Ejecución sencilla
 
 
 | Cons |
