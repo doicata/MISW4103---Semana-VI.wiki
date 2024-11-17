@@ -8,6 +8,5 @@
 
 | Cons |
 |------|
-
-|**Rendimiento:** Dependiendo del tamaño y cantidad de imágenes, el rendimiento puede verse afectado ya que consume muchos recursos físicos.|
-|**Limitaciones de Comparación:** Puede no ser tan preciso para comparaciones detalladas o complejas.|
+| **Rendimiento:** Dependiendo del tamaño y cantidad de imágenes, el rendimiento puede verse afectado ya que consume muchos recursos físicos. |
+| **Limitaciones de Comparación:** Puede no ser tan preciso para comparaciones detalladas o complejas. |
